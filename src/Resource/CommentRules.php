@@ -10,8 +10,8 @@ use Plasgos\CrmSdk\Response;
 use Plasgos\CrmSdk\Types\ApiTypes;
 
 /**
- * `$client->commentRules` — Instagram comment → automatic DM (and optional public reply). Scopes `automations:read` /
- * `automations:write`. A key only sees rules it issued. One DM per comment, within 7 days of the comment; when several
+ * `$client->commentRules` — Instagram comment → automatic DM (and optional public reply). Scopes `comment_rules:read` /
+ * `comment_rules:write`. A key only sees rules it issued. One DM per comment, within 7 days of the comment; when several
  * rules match, only the oldest runs. Results arrive as `instagram.comment_replied` / `instagram.comment_reply_failed`.
  *
  * @phpstan-import-type ListCommentRulesQuery from ApiTypes

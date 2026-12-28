@@ -3,6 +3,11 @@
 All notable changes to this package are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [2.3.1] - Unreleased
+
+### Changed
+- The comment rule scopes are now `comment_rules:read` and `comment_rules:write`; `automations:read` and `automations:write` are gone from the API and from the `Scope` type. `$client->commentRules` works as before. A key that only has the old scopes gets `scope_missing` until Plasgos grants the new ones or issues the key again.
+
 ## [2.3.0] - 2026-12-28
 
 The methods below need an API server that has CRM Channels; the sandbox has it first. A server without it answers `NotFoundException` `route_not_found`. Everything from 2.2.0 works unchanged.

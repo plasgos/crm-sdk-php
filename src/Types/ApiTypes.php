@@ -59,7 +59,7 @@ namespace Plasgos\CrmSdk\Types;
  *     count?: int,
  *   },
  * }
- * @phpstan-type Scope 'account:read'|'channels:read'|'channels:write'|'messages:read'|'messages:write'|'contacts:read'|'contacts:write'|'leads:read'|'leads:write'|'broadcasts:read'|'broadcasts:write'|'followups:read'|'followups:write'|'automations:read'|'automations:write'|'webhooks:manage'
+ * @phpstan-type Scope 'account:read'|'channels:read'|'channels:write'|'messages:read'|'messages:write'|'contacts:read'|'contacts:write'|'leads:read'|'leads:write'|'broadcasts:read'|'broadcasts:write'|'followups:read'|'followups:write'|'comment_rules:read'|'comment_rules:write'|'webhooks:manage'
  * @phpstan-type ChannelName 'whatsapp'|'instagram'|'messenger'|'webchat'|'email'
  * @phpstan-type Transport 'official'|'unofficial'
  * @phpstan-type Channel array{
