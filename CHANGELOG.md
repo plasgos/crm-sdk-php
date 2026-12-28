@@ -3,7 +3,7 @@
 All notable changes to this package are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
-## [2.3.1] - Unreleased
+## [2.3.1] - 2026-12-28
 
 ### Changed
 - The comment rule scopes are now `comment_rules:read` and `comment_rules:write`; `automations:read` and `automations:write` are gone from the API and from the `Scope` type. `$client->commentRules` works as before. A key that only has the old scopes gets `scope_missing` until Plasgos grants the new ones or issues the key again.
