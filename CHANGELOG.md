@@ -3,7 +3,9 @@
 All notable changes to this package are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [2.3.0] - 2026-12-28
+
+The methods below need an API server that has CRM Channels; the sandbox has it first. A server without it answers `NotFoundException` `route_not_found`. Everything from 2.2.0 works unchanged.
 
 ### Added (CRM Channels: Instagram & Messenger)
 - Connect accounts from your own product: `$client->channels->connect` (returns `authorize_url`), `channels->pendingAccounts`, `channels->selectAccount`, and `$client->endpoints->disconnect` (204, history stays). Scope `channels:write`.
